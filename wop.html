@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Workout Planner</title>
+
+  <link rel="stylesheet" href="wop.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <aside class="sidebar">
+      <h1>Workout Planner</h1>
+
+      <button id="themeToggle">Toggle Theme</button>
+
+      <div class="stats">
+        <h3>Stats</h3>
+        <p>Total Workouts: <span id="totalWorkouts">0</span></p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+
+      <section class="form-section">
+        <h2>Add Workout</h2>
+
+        <form id="workoutForm">
+
+          <input
+            type="text"
+            id="workoutName"
+            placeholder="Workout Name"
+            required
+          />
+
+          <input
+            type="text"
+            id="exerciseName"
+            placeholder="Exercise Name"
+            required
+          />
+
+          <input
+            type="number"
+            id="sets"
+            placeholder="Sets"
+            required
+          />
+
+          <input
+            type="number"
+            id="reps"
+            placeholder="Reps"
+            required
+          />
+
+          <select id="day" required>
+            <option value="">Select Day</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+          </select>
+
+          <button type="submit">Add Workout</button>
+        </form>
+      </section>
+
+      <section class="workout-section">
+        <h2>Your Workouts</h2>
+
+        <div id="workoutList" class="workout-list"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="wop.js"></script>
+</body>
+</html>
